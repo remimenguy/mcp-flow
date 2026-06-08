@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Backups created by the apply_patch tool
+.mcp-flow-backups/
+
+# Unrelated generated output (graphify, etc.)
+graphify-out/

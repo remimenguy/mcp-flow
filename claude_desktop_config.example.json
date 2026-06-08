@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcp-flow": {
+      "command": "node",
+      "args": ["/absolute/path/to/mcp flow/dist/index.js"]
+    }
+  }
+}
