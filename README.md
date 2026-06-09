@@ -227,7 +227,7 @@ covered by tests in [`tests/security.test.ts`](./tests/security.test.ts):
 
 ```
 src/
-  index.ts                 # MCP entrypoint: registers all 10 tools over stdio
+  index.ts                 # MCP entrypoint: registers all 11 tools over stdio
   types.ts                 # shared result/structure types
   core/
     security.ts            # path confinement, allowlist, masking, limits

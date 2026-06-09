@@ -45,7 +45,7 @@ async function main(): Promise<void> {
   await server.connect(transport);
 
   // stderr only — stdout is reserved for the MCP protocol.
-  console.error(`[mcp-flow] v${VERSION} ready on stdio (10 tools).`);
+  console.error(`[mcp-flow] v${VERSION} ready on stdio (11 tools).`);
 }
 
 main().catch((error: unknown) => {

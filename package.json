@@ -10,6 +10,7 @@
   "main": "dist/index.js",
   "files": [
     "dist",
+    "scripts",
     "README.md",
     "claude_desktop_config.example.json"
   ],
